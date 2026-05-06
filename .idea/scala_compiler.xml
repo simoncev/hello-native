@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ScalaCompilerConfiguration">
+    <option name="separateProdTestSources" value="true" />
+    <profile name="sbt 1" modules="scala-native-hello" />
+    <profile name="sbt 2" modules="scala-native-hello.main,scala-native-hello.test">
+      <plugins>
+        <plugin path="$USER_HOME$/Library/Caches/Coursier/v1/https/repo1.maven.org/maven2/org/scala-native/nscplugin_3.8.3/0.5.11/nscplugin_3.8.3-0.5.11.jar" />
+      </plugins>
+    </profile>
+  </component>
+</project>
